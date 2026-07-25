@@ -1,0 +1,42 @@
+
+
+
+
+
+                                       This file contain GK based on exercise 4.7
+
+
+1.
+Quc. : How to use f string
+
+ 1.1 f string ( f''/f"" ) another rival of str function
+ 1.2 everything goes inside those quotation mark (you can use one form (''/"") but not one at left side and another at right side both side should be same) are treat as a string
+ 1.3 but you can call variable value by using those variable. for separated normal string to variable use ( {} ) curly braces and put the variable inside the curly braces 
+ 1.4 you can even put more then one string variable in one curly braces or more than one int variable. But for print stirng with int side by side you need to change the int to str
+ 1.5 you can even multiply one int with another int inside curly braces using ( * ) asterisk
+ 1.6 you can also printup with quotation mark you just need to use different quotation mark from you use at start of sting ( after f {i.e. f''/f""} )  
+
+  Note : But is good to use ( "" ) double quotaion marks to use in f string (i.e. f"") since you may write words with (') single quotation (i.e. don't, can't, i'd) this kinf of word can may lead error if you gonna start with ('') single quotation mark for f sting (i.e. f'') but keep in mind that since you will start with ("") double quotation mark so you can't printout with ("") double quotation marks to show like that special/quotes (i.e. "quotes") you can use just use and print with ('') single quotation mark (i.e. 'quotes')
+  Dis : fstring are intruduced from python version 3.6 and above for past version you may need/seen format function ( .format() ). format function and fstring are both do the same work but just with little enchancement.
+          ( exmaple  below 
+                    "{} decorate {} stings {] to print".format(variable1, variable2, variable3) )
+       Note :  both fsting and format functions can't multiply strings with float 
+
+
+2.
+Quc. :  Create a float object named weight with the value 0.2, and create a string object named animal with the value "newt". Then use these objects to print the following string using only string concatenation
+
+ 2.1 read previous sessions (if you can't solve it then you did jump to this sessions)
+
+
+3.
+Quc. : Display the same string by using .format() and empty {} placeholders.
+
+ 3.1 see 1
+
+ 
+
+4.
+Quc. : Display the same string using an f-string
+
+  3.1 see Dis from 1
