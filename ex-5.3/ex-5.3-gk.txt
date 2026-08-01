@@ -1,0 +1,37 @@
+
+
+
+
+
+                                This file contain GK based on exercise 5.3
+
+
+
+1.
+Quc. : take user input (int value) power up them using (**) exponents and print the sum
+
+  1.1 everything you had already learn how to take user input | how to change str to int | how to print them all
+  1.2 just is something new here is (**) power root/exponents 
+
+   Note : Just see the source code man!!!
+
+
+
+
+ Some python Arithmetic Operators (Try this all on python shell first)
+
+ (+)  = Addition
+ (-)  = Subtraction
+ (*)  = Multiplication
+ (/)  = Division
+ (**) = Exponents
+ (//) = Floor Division
+ (%)  = Modulus
+
+ 
+
+
+
+
+
+

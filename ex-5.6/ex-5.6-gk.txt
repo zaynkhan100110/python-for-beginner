@@ -1,0 +1,32 @@
+
+
+
+
+
+                             This file contain GK based on exercise 5.6
+
+
+
+1.
+Quc. : Print the result of the calculation 3 ** .125 as a fixed-point number with three decimal places.
+
+ 1.1 just see the code  print_with_three_decimals.py file
+
+   Note : you will get bonus if you read that source file  print_with_three_decimals.py
+
+
+
+2.
+Quc. :  Print the number 150000 as currency with the thousands grouped with commas. Currency should be displayed with two decimal places.
+
+ 2.1 just read the code commas_in_counts.py
+
+
+3.
+Quc. :  Print the result of 2 / 10 as a percentage with no decimal places. The output should look like 20%.
+
+ 3.1 just read the code print_with_percentage.py
+
+
+
+        Note : Don't try to print too many numbers with (**) Exponents. That wll call an error (too long)

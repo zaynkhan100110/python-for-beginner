@@ -1,0 +1,45 @@
+	
+
+
+
+                                        This file contain GK based on exercise 4.8
+
+
+          Note : which file contains (bo) those are from book exercise
+
+
+
+
+1.
+Quc. :  In one line of code, display the result of trying to .find() the substring "a" in the string "AAA". The result should be -1
+
+  
+
+ 1.1 i just use simply print function to get printout on display (i get question to complete in one line) and inside of print function i type a string (from i need to search) then i add find function ( .find() ) and inside of find function i add another string (what to find)
+  
+   Note : find function ( .find() ) is very case sensitive mean if you type upper case to find but you have small case in string value even tho your spelling is correct but it will return (-1) mean not found also if you miss a blank space this will also lead you to wrong output/error or find function works on string (if you gonna find numerical string then use numerical string also in find function
+   Help : read find_string.py and find_string_bo.py
+
+
+
+
+2.
+Quc. : Replace every occurrence of the character "s" with "x" in the string
+                   "Somebody said something to Samantha."
+
+
+ 2.1 everything same as the find function just replace the function name ( .find() --> to .replace() )
+    
+    Note : you can replace one word at a time and if you to change another word then you just need to use another replace function (i mean in another line use the past replace result using variable then use replace function again 
+
+
+3.
+Quc. : take input from user and from that input find a perticuler letter
+
+  3.1 i added some strings value for guide the user but those are optional then added input function to take input from the user and assign a variable to save that result
+  3.2 then the print function to print the result and inside the print function added some decorated text and (+) sign for add more beside then the str function (find function returns itnt value) to change the find value to str then inside the str function i added the variable i want to get the letter and then added the find function to find the word from the variable then inside the find function i added the string/letter i want to find and again (+) sign to add more decorate text 
+  3.3 i use directly print with one line of code but it's good to make simplier with adding more lines and use one function to perform one change (i.e. not find function and str function also print at once you should make those three function in three lines
+  
+
+
+    Note : 3.1, 3.2 are based on input_find_bo.py

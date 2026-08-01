@@ -1,0 +1,44 @@
+
+
+
+
+
+                                       This file contain GK based on exercise 5.5
+
+
+1.
+Quc. : How to print round in int 
+
+ 1.1 just take the input then you have to change the (input) str to float/int (i am doing with float)
+ 1.2 the use the round function ( round() ) and put the variable (float value) inside it and assign a variable to save
+ 1.3 you can just print with print function with f string in it (f string made easy to printout with variable,int,float,str all at once without extra functions)
+   
+       Note : round function ( round() ) work is print the nearest value (i.e. normal 2.4 = round 2 (if int)  or 2.0 (if float) normal 2.6 = round 3/3.0) 
+        Dis. : Read more about round function on online (some round function cal blow your mind)
+
+
+2.
+Quc. : How to print absolute value of a int/float
+
+ 2.1 everything like 1 just use abs function ( abs() ) instead round function
+
+
+   Note : abs function ( abs() ) work is just print the absolute value (i.e. normal -2.4 = absolute 2.4) if 20 is (positive) then abs will be 20 (positive) but is -20 is (nagative) then abs will be 20 (positive) ( normal = { positive ≠ nagative } | abs = { positive = nagative } )
+
+
+
+3.
+Quc. : Print the differnce
+
+ 3.1 same as previous take input but twice this time and change those str to int/float (i am using float) and assign both float value to two different variables
+ 3.2 use addition (+) to combine those two float value and assign a new variable
+ 3.3 now use is integer function ( .is_integer() ) to check, the value is that really a integer/number (a full number)
+ 3.4 andjust print
+
+
+    Note : the is integer function ( .is_integer() ) only returns True or False based on result. (i.e. if the sum of user input is a full number/int Like : 22 {without decimals} then the print/result will be True but if the sum is comes with float Like : 23.22 {with decimals} then the print/result will be False
+
+
+
+
+            Dis. : If you read/did every exercise then you are not very beginner so from now i am not gonna use explain everything in detail (otherwise some guys will jump from start to middle and can't learn anything). So read the code first and try to understand what i want to mean with my code just. 

@@ -1,0 +1,33 @@
+
+
+
+
+                                This file contains GK based on exercise 5.1
+
+
+1.
+Quc. : create two variables holding int values but one is without (_) underscore and another is with (_) underscores and then print tjem both in seperate line
+
+
+ 1.1 just type 25000000 (int value given in book) and assign to a variable (num1)
+ 1.2 this time don't just type 25000000 but add some (_) underscores for make it more human easy to read (in math like we use {,} comma {python doesn't suupot comma}. nothing special of (_) it's just make big numbers easy to read mean (i.e. both 2222 and 22_22 are the same) and assign the value to another variable
+ 1.3 then use two print function to print both in seperate lines
+
+
+
+2.
+Quc. : 
+
+
+ 2.1 i just make more advance readable version of big numbers (175*10**3 or 175x10{raise 3} 175e3 all are same) and assign to a variable
+ 2.2 and just print
+
+             Note : it's print the result in floating numbers
+
+
+3.
+Quc. :  In IDLE’s interactive window, try to find the smallest exponent N for which 2e<N>, where <N> is replaced with your number, returns in 
+ 
+
+ 3.1 python have set a/have maximum value what you can write which is (2e400)
+ 3.2 this will rutern (inf) as print which mean infinity
