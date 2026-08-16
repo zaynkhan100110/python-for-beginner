@@ -1,0 +1,21 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                      This file contain GK based on exercise 8.5
+
+
+
+  Note : (while True:) just create a loop untill you set a break or break condition. if you don't set a break or break condition then the loop will be an (infinite loop)
+  Note : Nothing new (maybe) so read the codes and for reference read previous exercises
+

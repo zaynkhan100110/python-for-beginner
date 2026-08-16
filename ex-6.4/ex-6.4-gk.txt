@@ -1,0 +1,54 @@
+
+
+
+
+
+
+
+
+
+
+                                   This file contain GK based on exercise 6.4
+
+
+
+
+              Note : if top/reach set to 11 it means it will print untill 11 which 10
+
+
+1.
+Quc. : how to print 2 through 10 each on new line using for loop with range
+
+ 1.1 first use (for) to tell the python this is going to be a for loop
+ 1.2 then set a variable name
+ 1.3 then use (in) to tell where from get the data/or perameter
+ 1.4 then (range) perameter for define start from where to end where (just set a range to print)
+ 1.5 for close the loop signature use (:) colon
+ 1.6 then just use print function to print out the result using the variable
+
+
+
+2.
+Quc. : how to print 2 through 10 using the while loop
+
+ 2.1 first we create a variable and assign a gound value (our start value 2)
+ 2.2 then start with (while) keyword to tell python this is going to be while loop
+ 2.3 then call the variable we created (ground) and add a (<) less than (11) (our top) reach point then close the signature with (:) colon
+ 2.4 then print then variable (2) will be print
+ 2.5 then call the variable again and add 1 (+ 1) and assign to the same variable. This does is after print thr ground it will add 2 + 1 = 3 and so on untill 11 or untill get equal to the top (11). and when it will hits 11 and (<) less than become false the loop will be stoped
+ 
+
+           
+
+3.
+Quc. :  Write a function called doubles() that takes a number as its input and doubles it. Then use doubles() in a loop to double the number 2 three times, displaying each result on a separate line. Here’s some
+          sample output:
+          4
+          8
+          16
+
+
+
+ 3.1 null
+
+  Note : i am not gonna explain how and what's going on in that's program. This take as your test. Read the code function_loop_print.py and understand what does that program (You can get comments as your ally)
