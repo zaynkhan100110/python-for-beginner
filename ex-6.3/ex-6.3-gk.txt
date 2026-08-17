@@ -1,0 +1,24 @@
+
+
+
+
+
+
+                              This file contaiins GK based on exercise 6.3
+
+
+
+
+1.
+Quc. : write a program that takes input Celsius value and return the Fahrenheit value
+
+ 1.1 define a function with (def) and then the function name then inside the perenthes ( () ) i added the expected input (i want just one input)
+ 1.2 then in the next line (with few white spaces) i added the ormula to change value from Celsius to Fahrenheit and assign a variable on it
+ 1.3 then the last line of function   i added the return perameter to with the variable (holds the formula) to get the value back to the function
+              ______________________
+ 1.4 then just taking just 1 input perameter (since we just delcare to take one perameter in function) from user then change str to float and assign the result to a variable
+ 1.5 then just print with print function with f string and inside of f string i added decorated text also call the veriable also a function call (the function we had made) and inside that function i added the variable (holds the user input float value)
+  
+     Note : 2nd part is the same as 1st part except the formula i don't have to write gk on it
+     Note : fo more better understand read the temperature.py file
+     Note : read and do exercise 5.6 to understand the decimal points

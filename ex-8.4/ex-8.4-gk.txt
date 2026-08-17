@@ -1,0 +1,26 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                           This file contain GK based on exercise 8.4
+
+
+
+Null.
+Quc. : Write a program called factors.py that asks the user to input a positive integer and then prints out the factors of that number.
+
+ Note : Read factors.py file (contain comments)
+
+   Dis. : is's all about a equation
+
+    Note : if you jump on this exercise from bottom then you gonna get white

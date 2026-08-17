@@ -1,0 +1,24 @@
+
+
+
+
+
+
+
+
+                                        This file contain GK based on exercise 8.8
+
+
+
+Null.
+Quc. : flip a coin both side and keep track how many flips they needed to flips both sides and fips about '10_000' times and print the avarage
+     Note : This is summary of the question from book
+
+
+ Note : just read the code counts_random_counts.py (comment included) and understand
+
+
+  Dis. : i take help from ai too many times for this exerise. you can get the promts and also a proto type (which helps me to write more easily) in this ex-8.8 folder (just look in them)
+
+
+   Note : use ai for understand not to write answer for you (use the ai don't let ai to use you)

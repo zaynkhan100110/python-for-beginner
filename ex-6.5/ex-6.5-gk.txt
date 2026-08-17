@@ -1,0 +1,14 @@
+
+
+
+
+
+                                 This file contain GK based on exercise 6.5
+
+
+
+
+  Dis : No gk needed read the code invest.py and understand
+
+
+   Note : All other files on this exercise are for reference and guide (Don't mind to read them also)

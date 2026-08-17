@@ -1,0 +1,33 @@
+
+
+
+
+
+
+
+
+
+
+
+                                           This file contain GK based on exercise 8.6
+
+
+
+
+1.
+Quc. : take user input (int). until user enter number (int) then throw an error and ask again for enter
+
+ 1.1 the (try:) tells the python to get the conditional requirement 
+ 1.2 the (except) tells the python you can except some error or condition if the (try:) condition isn't met
+
+
+
+2.
+Quc. :  Write a program that asks the user to input a string and an integer n, then displays the character at index n in the string. Use error handling to make sure the program doesn’t crash if the user enters something other than an integer or if the index is out of bounds. The program should display a different message depending on which error occurs
+
+
+ Note : just read the source code str_int_input_or_error.py (comments included)
+  Dis. : that result was produced by ai 1.5 weeks before i write this (maybe).
+ Note : even tho that was ai produced but i don't wrote this program back then cuz i really don't want be rest on ai so i take time to forget the result and today is the day to git upload so i can't wait any longer. Interesting part is i don't forget the structure (how simple that was). i write this today without look in ai (comments on me ofcourse)
+ Note : This is very great shame on me (i can't solve before ai) but also a great learn
+ Dis. : 'use ai don't let ai use you'
