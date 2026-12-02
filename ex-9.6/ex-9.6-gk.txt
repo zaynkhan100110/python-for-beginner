@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+                               This file contain GK based on exercise 9.6
+
+
+
+
+    Note : just read the source code (i had included comments)
+     Dis. : this exercise is super easy (if you did previous exercies)

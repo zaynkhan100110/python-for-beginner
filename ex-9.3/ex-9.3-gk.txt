@@ -1,0 +1,19 @@
+
+
+
+
+
+
+
+
+
+
+
+
+                                                This file contain GK based on exercise 9.3
+
+
+
+
+    Note : just read the source code (i added the comments)
+     Dis. : You don't have seen this easy exercise before (if you had did every other past exercises)

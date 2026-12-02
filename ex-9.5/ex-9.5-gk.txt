@@ -1,0 +1,28 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                       This file contain GK based on exercise 9.5
+
+
+
+
+      Note : works_correct.py is actually meets the every requirment form thr Quc. (maybe). But the works_fine.py is alternative but not replacement of correct one
+        Quc. : Huh ! why the works_correct.py and works_fine.py seems same also prints same as requirment then what makes the works_correct.py better ?
+        Ans. : If you look very closely that the works_correct.py have a specific and just the amounts of random values/elements as ask in quc. but in works_fine.py every list have 3 elements/values which is not get told in quc. (But both works same since i pulled only elements/values as much i needed for print even there is exist some extra values/elements in the lists. Also even we have extra values/elements but not excced to maximum values/elements told by quc. which is 3)
+
+     Note : reason behind making 2 files on same result is the works_fine.py ist's soo simple to read and understand with no complex function so i build the works_fine.py which is pretty mature looking
+
+
+       Dis. You know this exercise is getting easier as i go further (so read the previous exercises to make easier also for you)

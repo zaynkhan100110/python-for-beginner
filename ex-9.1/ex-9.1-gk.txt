@@ -1,0 +1,18 @@
+
+
+
+
+
+
+                                                 This file contain gk based on exercise 9.1
+
+
+
+
+
+Note : the 'tuple' and 'str' have so many similler/common (just read the sources codes)
+Note : the one thing 'tuple'is better than 'str' is 'tuple' is sequence based mean ('three' comes after 'two' and 'two' cpmes after 'one' { 1 --> 2 -->3} and tuple store them as separated for each sequance for multi use (you can combined them into '1' also)
+
+
+    Dis. : i am not explain anything here (just read the source codes {i had included comments} and understand how simple the 'tuple' is just like 'str')
+

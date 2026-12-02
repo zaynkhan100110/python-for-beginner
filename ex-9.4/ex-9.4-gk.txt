@@ -1,0 +1,35 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                      This file contaion GK based on exercise 9.4
+
+
+
+
+
+          Dis. : In this exercise was a challange from book (yes there were challanges we had already did)
+
+          Note : Just read the source code (i included the comments)
+
+
+          Note : This exercise is more easy than you think (if you had did previous exercises) read after remove/ignoring the comment/s
+
+          Dis. : This takes me about 1.5-2 days to understand (but i was really fun and easy to build)
+
+          Note : If you think if takes 1.5-2 days to complete then how this is easy (well while writing/building this is get too less errors)
+
+
+
+           Knowledge : pyide/pyshell/pythoninteractivewindow whatever you call use that before write and get error in main file (this helps to get realtime answer 'i don't need save/write/delete/run everytime') and this saves too much times than you can think
